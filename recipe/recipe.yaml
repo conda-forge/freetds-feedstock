@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: freetds
-  version: "1.5.22"
+  version: "1.6"
 
 package:
   name: ${{ name }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://www.freetds.org/files/stable/freetds-${{ version }}.tar.gz
-  sha256: 8e4056159788569ccfa72eefe6d91fa0c07c8278a54176f4263fa1ee754621d3
+  sha256: 9d43a7d7bcec9d580b87ecaccd53a41f8ab77fe4d01406346939f47a62ddc868
 
 build:
   number: 0
